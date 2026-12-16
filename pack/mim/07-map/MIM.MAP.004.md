@@ -115,7 +115,7 @@ generated: true
 | MIM.M.012 | Spaced Repetition | Distributing learning over increasing time intervals rather than massing it into a single session. Second highest-rated learning strategy (d=0.54). | active |
 | MIM.M.013 | Spiral Curriculum (Спиральный учебный план) | Метод организации учебного материала, при котором ключевые концепции повторно изучаются на возрастающей глубине (Bloom 0→5). 3 принципа Bruner: (1) тема посещается многократно, (2) сложность растёт с каждым посещением, (3) новое обучение явно связано со старым. Современные реализации: CPA (Singapore Math), Cosmic Education (Montessori), Mastery-based progression. | active |
 | MIM.M.014 | Negative Branch Reservation | — | active |
-| MIM.M.015 | Evaporating Cloud (EC) | — | active |
+| MIM.M.015 | Конфликтное облако (Evaporating Cloud) | — | active |
 | MIM.M.016 | Concept Registry — детектор связности и редундантности учебного материала | — | draft |
 | MIM.M.017 | Concept Map Prerequisite | — | draft |
 | MIM.M.018 | Voice Thinker Practitioner | — | draft |
